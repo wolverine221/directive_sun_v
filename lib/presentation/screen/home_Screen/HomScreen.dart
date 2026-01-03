@@ -1,5 +1,8 @@
+import 'package:directive_sun/constant/app_constant/AppConstant.dart';
 import 'package:flutter/material.dart';
 import 'dart:math' as math;
+
+import 'package:flutter_screenutil/flutter_screenutil.dart';
 
 
 
@@ -66,16 +69,15 @@ class _HomePageState extends State<HomePage>
             ],
           ),
         ),
-        child: SafeArea(
-          child: Column(
-            children: [
-              _buildHeader(),
-              Expanded(
-                child: _buildMainContent(),
-              ),
-              _buildBottomInfo(),
-            ],
-          ),
+        child: Column(
+          children: [
+            30.verticalSpace,
+            _buildHeader(),
+            Expanded(
+              child: _buildMainContent(),
+            ),
+            _buildBottomInfo(),
+          ],
         ),
       ),
     );
